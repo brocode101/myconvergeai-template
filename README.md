@@ -1,1 +1,1 @@
-# myconvergeai-template
+# ai-based-template
